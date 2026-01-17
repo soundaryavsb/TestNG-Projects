@@ -6,7 +6,7 @@
       <class name="project_01_AutomationExerciseSite.LoginPage">
         <methods>
           <include name="LaunchChrome"/>
-          <include name="Login_TS_Login_006"/>
+          <include name="Login_TS_Login_007"/>
           <include name="quitBrowser"/>
         </methods>
       </class> <!-- project_01_AutomationExerciseSite.LoginPage -->
