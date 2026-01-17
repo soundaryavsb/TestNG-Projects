@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Automation suite]">
+  <test thread-count="5" name="Automation Test(failed)">
+    <classes>
+      <class name="project_01_AutomationExerciseSite.LoginPage">
+        <methods>
+          <include name="LaunchChrome"/>
+          <include name="Login_TS_Login_006"/>
+          <include name="quitBrowser"/>
+        </methods>
+      </class> <!-- project_01_AutomationExerciseSite.LoginPage -->
+    </classes>
+  </test> <!-- Automation Test(failed) -->
+</suite> <!-- Failed suite [Automation suite] -->
