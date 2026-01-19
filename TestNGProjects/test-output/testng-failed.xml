@@ -5,9 +5,18 @@
     <classes>
       <class name="project_01_AutomationExerciseSite.LoginPage">
         <methods>
+          <include name="Login_TS_Login_010"/>
           <include name="LaunchChrome"/>
+          <include name="Login_TS_Login_009"/>
           <include name="Login_TS_Login_007"/>
+          <include name="Login_TS_Login_008"/>
+          <include name="Login_TS_Login_005"/>
+          <include name="Login_TS_Login_006"/>
+          <include name="Login_TS_Login_003"/>
           <include name="quitBrowser"/>
+          <include name="Login_TS_Login_004"/>
+          <include name="Login_TS_Login_001"/>
+          <include name="Login_TS_Login_002"/>
         </methods>
       </class> <!-- project_01_AutomationExerciseSite.LoginPage -->
     </classes>

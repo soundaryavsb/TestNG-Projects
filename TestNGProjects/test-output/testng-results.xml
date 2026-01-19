@@ -2,128 +2,128 @@
 <testng-results ignored="0" total="10" passed="10" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-01-17T23:36:25 IST" name="Default suite" finished-at="2026-01-17T23:38:27 IST" duration-ms="122127">
+  <suite started-at="2026-01-19T12:41:35 IST" name="Default suite" finished-at="2026-01-19T12:43:29 IST" duration-ms="114544">
     <groups>
     </groups>
-    <test started-at="2026-01-17T23:36:25 IST" name="Default test" finished-at="2026-01-17T23:38:27 IST" duration-ms="122127">
+    <test started-at="2026-01-19T12:41:35 IST" name="Default test" finished-at="2026-01-19T12:43:29 IST" duration-ms="114544">
       <class name="project_01_AutomationExerciseSite.LoginPage">
-        <test-method is-config="true" signature="LaunchChrome()[pri:0, instance:project_01_AutomationExerciseSite.LoginPage@3a52dba3]" started-at="2026-01-17T23:36:25 IST" name="LaunchChrome" finished-at="2026-01-17T23:36:34 IST" duration-ms="8306" status="PASS">
+        <test-method is-config="true" signature="LaunchChrome()[pri:0, instance:project_01_AutomationExerciseSite.LoginPage@3a52dba3]" started-at="2026-01-19T12:41:35 IST" name="LaunchChrome" finished-at="2026-01-19T12:41:42 IST" duration-ms="7402" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- LaunchChrome -->
-        <test-method signature="Login_TS_Login_001()[pri:0, instance:project_01_AutomationExerciseSite.LoginPage@3a52dba3]" started-at="2026-01-17T23:36:34 IST" name="Login_TS_Login_001" finished-at="2026-01-17T23:36:40 IST" duration-ms="6656" status="PASS">
+        <test-method signature="Login_TS_Login_001()[pri:0, instance:project_01_AutomationExerciseSite.LoginPage@3a52dba3]" started-at="2026-01-19T12:41:42 IST" name="Login_TS_Login_001" finished-at="2026-01-19T12:41:51 IST" duration-ms="8189" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- Login_TS_Login_001 -->
-        <test-method is-config="true" signature="quitBrowser()[pri:0, instance:project_01_AutomationExerciseSite.LoginPage@3a52dba3]" started-at="2026-01-17T23:36:40 IST" name="quitBrowser" finished-at="2026-01-17T23:36:43 IST" duration-ms="2591" status="PASS">
+        <test-method is-config="true" signature="quitBrowser()[pri:0, instance:project_01_AutomationExerciseSite.LoginPage@3a52dba3]" started-at="2026-01-19T12:41:51 IST" name="quitBrowser" finished-at="2026-01-19T12:41:53 IST" duration-ms="2639" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- quitBrowser -->
-        <test-method is-config="true" signature="LaunchChrome()[pri:0, instance:project_01_AutomationExerciseSite.LoginPage@3a52dba3]" started-at="2026-01-17T23:36:43 IST" name="LaunchChrome" finished-at="2026-01-17T23:36:48 IST" duration-ms="5389" status="PASS">
+        <test-method is-config="true" signature="LaunchChrome()[pri:0, instance:project_01_AutomationExerciseSite.LoginPage@3a52dba3]" started-at="2026-01-19T12:41:53 IST" name="LaunchChrome" finished-at="2026-01-19T12:41:58 IST" duration-ms="5137" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- LaunchChrome -->
-        <test-method signature="Login_TS_Login_002()[pri:0, instance:project_01_AutomationExerciseSite.LoginPage@3a52dba3]" started-at="2026-01-17T23:36:48 IST" name="Login_TS_Login_002" finished-at="2026-01-17T23:36:51 IST" duration-ms="2420" status="PASS">
+        <test-method signature="Login_TS_Login_002()[pri:0, instance:project_01_AutomationExerciseSite.LoginPage@3a52dba3]" started-at="2026-01-19T12:41:58 IST" name="Login_TS_Login_002" finished-at="2026-01-19T12:42:02 IST" duration-ms="3335" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- Login_TS_Login_002 -->
-        <test-method is-config="true" signature="quitBrowser()[pri:0, instance:project_01_AutomationExerciseSite.LoginPage@3a52dba3]" started-at="2026-01-17T23:36:51 IST" name="quitBrowser" finished-at="2026-01-17T23:36:53 IST" duration-ms="2447" status="PASS">
+        <test-method is-config="true" signature="quitBrowser()[pri:0, instance:project_01_AutomationExerciseSite.LoginPage@3a52dba3]" started-at="2026-01-19T12:42:02 IST" name="quitBrowser" finished-at="2026-01-19T12:42:04 IST" duration-ms="2288" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- quitBrowser -->
-        <test-method is-config="true" signature="LaunchChrome()[pri:0, instance:project_01_AutomationExerciseSite.LoginPage@3a52dba3]" started-at="2026-01-17T23:36:53 IST" name="LaunchChrome" finished-at="2026-01-17T23:36:58 IST" duration-ms="4612" status="PASS">
+        <test-method is-config="true" signature="LaunchChrome()[pri:0, instance:project_01_AutomationExerciseSite.LoginPage@3a52dba3]" started-at="2026-01-19T12:42:04 IST" name="LaunchChrome" finished-at="2026-01-19T12:42:08 IST" duration-ms="4516" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- LaunchChrome -->
-        <test-method signature="Login_TS_Login_003()[pri:0, instance:project_01_AutomationExerciseSite.LoginPage@3a52dba3]" started-at="2026-01-17T23:36:58 IST" name="Login_TS_Login_003" finished-at="2026-01-17T23:37:01 IST" duration-ms="3128" status="PASS">
+        <test-method signature="Login_TS_Login_003()[pri:0, instance:project_01_AutomationExerciseSite.LoginPage@3a52dba3]" started-at="2026-01-19T12:42:08 IST" name="Login_TS_Login_003" finished-at="2026-01-19T12:42:10 IST" duration-ms="1158" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- Login_TS_Login_003 -->
-        <test-method is-config="true" signature="quitBrowser()[pri:0, instance:project_01_AutomationExerciseSite.LoginPage@3a52dba3]" started-at="2026-01-17T23:37:01 IST" name="quitBrowser" finished-at="2026-01-17T23:37:03 IST" duration-ms="2425" status="PASS">
+        <test-method is-config="true" signature="quitBrowser()[pri:0, instance:project_01_AutomationExerciseSite.LoginPage@3a52dba3]" started-at="2026-01-19T12:42:10 IST" name="quitBrowser" finished-at="2026-01-19T12:42:12 IST" duration-ms="2204" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- quitBrowser -->
-        <test-method is-config="true" signature="LaunchChrome()[pri:0, instance:project_01_AutomationExerciseSite.LoginPage@3a52dba3]" started-at="2026-01-17T23:37:03 IST" name="LaunchChrome" finished-at="2026-01-17T23:37:10 IST" duration-ms="6720" status="PASS">
+        <test-method is-config="true" signature="LaunchChrome()[pri:0, instance:project_01_AutomationExerciseSite.LoginPage@3a52dba3]" started-at="2026-01-19T12:42:12 IST" name="LaunchChrome" finished-at="2026-01-19T12:42:17 IST" duration-ms="5210" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- LaunchChrome -->
-        <test-method signature="Login_TS_Login_004()[pri:0, instance:project_01_AutomationExerciseSite.LoginPage@3a52dba3]" started-at="2026-01-17T23:37:10 IST" name="Login_TS_Login_004" finished-at="2026-01-17T23:37:15 IST" duration-ms="5052" status="PASS">
+        <test-method signature="Login_TS_Login_004()[pri:0, instance:project_01_AutomationExerciseSite.LoginPage@3a52dba3]" started-at="2026-01-19T12:42:17 IST" name="Login_TS_Login_004" finished-at="2026-01-19T12:42:19 IST" duration-ms="2112" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- Login_TS_Login_004 -->
-        <test-method is-config="true" signature="quitBrowser()[pri:0, instance:project_01_AutomationExerciseSite.LoginPage@3a52dba3]" started-at="2026-01-17T23:37:15 IST" name="quitBrowser" finished-at="2026-01-17T23:37:18 IST" duration-ms="2421" status="PASS">
+        <test-method is-config="true" signature="quitBrowser()[pri:0, instance:project_01_AutomationExerciseSite.LoginPage@3a52dba3]" started-at="2026-01-19T12:42:19 IST" name="quitBrowser" finished-at="2026-01-19T12:42:21 IST" duration-ms="2296" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- quitBrowser -->
-        <test-method is-config="true" signature="LaunchChrome()[pri:0, instance:project_01_AutomationExerciseSite.LoginPage@3a52dba3]" started-at="2026-01-17T23:37:18 IST" name="LaunchChrome" finished-at="2026-01-17T23:37:26 IST" duration-ms="8320" status="PASS">
+        <test-method is-config="true" signature="LaunchChrome()[pri:0, instance:project_01_AutomationExerciseSite.LoginPage@3a52dba3]" started-at="2026-01-19T12:42:21 IST" name="LaunchChrome" finished-at="2026-01-19T12:42:27 IST" duration-ms="5657" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- LaunchChrome -->
-        <test-method signature="Login_TS_Login_005()[pri:0, instance:project_01_AutomationExerciseSite.LoginPage@3a52dba3]" started-at="2026-01-17T23:37:26 IST" name="Login_TS_Login_005" finished-at="2026-01-17T23:37:26 IST" duration-ms="582" status="PASS">
+        <test-method signature="Login_TS_Login_005()[pri:0, instance:project_01_AutomationExerciseSite.LoginPage@3a52dba3]" started-at="2026-01-19T12:42:27 IST" name="Login_TS_Login_005" finished-at="2026-01-19T12:42:28 IST" duration-ms="621" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- Login_TS_Login_005 -->
-        <test-method is-config="true" signature="quitBrowser()[pri:0, instance:project_01_AutomationExerciseSite.LoginPage@3a52dba3]" started-at="2026-01-17T23:37:26 IST" name="quitBrowser" finished-at="2026-01-17T23:37:29 IST" duration-ms="2439" status="PASS">
+        <test-method is-config="true" signature="quitBrowser()[pri:0, instance:project_01_AutomationExerciseSite.LoginPage@3a52dba3]" started-at="2026-01-19T12:42:28 IST" name="quitBrowser" finished-at="2026-01-19T12:42:30 IST" duration-ms="2413" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- quitBrowser -->
-        <test-method is-config="true" signature="LaunchChrome()[pri:0, instance:project_01_AutomationExerciseSite.LoginPage@3a52dba3]" started-at="2026-01-17T23:37:29 IST" name="LaunchChrome" finished-at="2026-01-17T23:37:34 IST" duration-ms="5564" status="PASS">
+        <test-method is-config="true" signature="LaunchChrome()[pri:0, instance:project_01_AutomationExerciseSite.LoginPage@3a52dba3]" started-at="2026-01-19T12:42:30 IST" name="LaunchChrome" finished-at="2026-01-19T12:42:38 IST" duration-ms="7740" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- LaunchChrome -->
-        <test-method signature="Login_TS_Login_006()[pri:0, instance:project_01_AutomationExerciseSite.LoginPage@3a52dba3]" started-at="2026-01-17T23:37:34 IST" name="Login_TS_Login_006" finished-at="2026-01-17T23:37:35 IST" duration-ms="869" status="PASS">
+        <test-method signature="Login_TS_Login_006()[pri:0, instance:project_01_AutomationExerciseSite.LoginPage@3a52dba3]" started-at="2026-01-19T12:42:38 IST" name="Login_TS_Login_006" finished-at="2026-01-19T12:42:39 IST" duration-ms="829" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- Login_TS_Login_006 -->
-        <test-method is-config="true" signature="quitBrowser()[pri:0, instance:project_01_AutomationExerciseSite.LoginPage@3a52dba3]" started-at="2026-01-17T23:37:35 IST" name="quitBrowser" finished-at="2026-01-17T23:37:38 IST" duration-ms="2368" status="PASS">
+        <test-method is-config="true" signature="quitBrowser()[pri:0, instance:project_01_AutomationExerciseSite.LoginPage@3a52dba3]" started-at="2026-01-19T12:42:39 IST" name="quitBrowser" finished-at="2026-01-19T12:42:41 IST" duration-ms="2445" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- quitBrowser -->
-        <test-method is-config="true" signature="LaunchChrome()[pri:0, instance:project_01_AutomationExerciseSite.LoginPage@3a52dba3]" started-at="2026-01-17T23:37:38 IST" name="LaunchChrome" finished-at="2026-01-17T23:37:43 IST" duration-ms="5397" status="PASS">
+        <test-method is-config="true" signature="LaunchChrome()[pri:0, instance:project_01_AutomationExerciseSite.LoginPage@3a52dba3]" started-at="2026-01-19T12:42:41 IST" name="LaunchChrome" finished-at="2026-01-19T12:42:47 IST" duration-ms="5453" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- LaunchChrome -->
-        <test-method signature="Login_TS_Login_007()[pri:0, instance:project_01_AutomationExerciseSite.LoginPage@3a52dba3]" started-at="2026-01-17T23:37:43 IST" name="Login_TS_Login_007" finished-at="2026-01-17T23:37:45 IST" duration-ms="1831" status="PASS">
+        <test-method signature="Login_TS_Login_007()[pri:0, instance:project_01_AutomationExerciseSite.LoginPage@3a52dba3]" started-at="2026-01-19T12:42:47 IST" name="Login_TS_Login_007" finished-at="2026-01-19T12:42:48 IST" duration-ms="1820" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- Login_TS_Login_007 -->
-        <test-method is-config="true" signature="quitBrowser()[pri:0, instance:project_01_AutomationExerciseSite.LoginPage@3a52dba3]" started-at="2026-01-17T23:37:45 IST" name="quitBrowser" finished-at="2026-01-17T23:37:47 IST" duration-ms="2361" status="PASS">
+        <test-method is-config="true" signature="quitBrowser()[pri:0, instance:project_01_AutomationExerciseSite.LoginPage@3a52dba3]" started-at="2026-01-19T12:42:48 IST" name="quitBrowser" finished-at="2026-01-19T12:42:51 IST" duration-ms="2465" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- quitBrowser -->
-        <test-method is-config="true" signature="LaunchChrome()[pri:0, instance:project_01_AutomationExerciseSite.LoginPage@3a52dba3]" started-at="2026-01-17T23:37:47 IST" name="LaunchChrome" finished-at="2026-01-17T23:37:53 IST" duration-ms="6061" status="PASS">
+        <test-method is-config="true" signature="LaunchChrome()[pri:0, instance:project_01_AutomationExerciseSite.LoginPage@3a52dba3]" started-at="2026-01-19T12:42:51 IST" name="LaunchChrome" finished-at="2026-01-19T12:42:57 IST" duration-ms="5751" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- LaunchChrome -->
-        <test-method signature="Login_TS_Login_008()[pri:0, instance:project_01_AutomationExerciseSite.LoginPage@3a52dba3]" started-at="2026-01-17T23:37:53 IST" name="Login_TS_Login_008" finished-at="2026-01-17T23:37:54 IST" duration-ms="1042" status="PASS">
+        <test-method signature="Login_TS_Login_008()[pri:0, instance:project_01_AutomationExerciseSite.LoginPage@3a52dba3]" started-at="2026-01-19T12:42:57 IST" name="Login_TS_Login_008" finished-at="2026-01-19T12:42:58 IST" duration-ms="1501" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- Login_TS_Login_008 -->
-        <test-method is-config="true" signature="quitBrowser()[pri:0, instance:project_01_AutomationExerciseSite.LoginPage@3a52dba3]" started-at="2026-01-17T23:37:54 IST" name="quitBrowser" finished-at="2026-01-17T23:37:57 IST" duration-ms="2374" status="PASS">
+        <test-method is-config="true" signature="quitBrowser()[pri:0, instance:project_01_AutomationExerciseSite.LoginPage@3a52dba3]" started-at="2026-01-19T12:42:58 IST" name="quitBrowser" finished-at="2026-01-19T12:43:01 IST" duration-ms="2448" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- quitBrowser -->
-        <test-method is-config="true" signature="LaunchChrome()[pri:0, instance:project_01_AutomationExerciseSite.LoginPage@3a52dba3]" started-at="2026-01-17T23:37:57 IST" name="LaunchChrome" finished-at="2026-01-17T23:38:03 IST" duration-ms="5801" status="PASS">
+        <test-method is-config="true" signature="LaunchChrome()[pri:0, instance:project_01_AutomationExerciseSite.LoginPage@3a52dba3]" started-at="2026-01-19T12:43:01 IST" name="LaunchChrome" finished-at="2026-01-19T12:43:07 IST" duration-ms="6363" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- LaunchChrome -->
-        <test-method signature="Login_TS_Login_009()[pri:0, instance:project_01_AutomationExerciseSite.LoginPage@3a52dba3]" started-at="2026-01-17T23:38:03 IST" name="Login_TS_Login_009" finished-at="2026-01-17T23:38:06 IST" duration-ms="2932" status="PASS">
+        <test-method signature="Login_TS_Login_009()[pri:0, instance:project_01_AutomationExerciseSite.LoginPage@3a52dba3]" started-at="2026-01-19T12:43:07 IST" name="Login_TS_Login_009" finished-at="2026-01-19T12:43:10 IST" duration-ms="3177" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- Login_TS_Login_009 -->
-        <test-method is-config="true" signature="quitBrowser()[pri:0, instance:project_01_AutomationExerciseSite.LoginPage@3a52dba3]" started-at="2026-01-17T23:38:06 IST" name="quitBrowser" finished-at="2026-01-17T23:38:08 IST" duration-ms="2482" status="PASS">
+        <test-method is-config="true" signature="quitBrowser()[pri:0, instance:project_01_AutomationExerciseSite.LoginPage@3a52dba3]" started-at="2026-01-19T12:43:10 IST" name="quitBrowser" finished-at="2026-01-19T12:43:13 IST" duration-ms="2442" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- quitBrowser -->
-        <test-method is-config="true" signature="LaunchChrome()[pri:0, instance:project_01_AutomationExerciseSite.LoginPage@3a52dba3]" started-at="2026-01-17T23:38:08 IST" name="LaunchChrome" finished-at="2026-01-17T23:38:17 IST" duration-ms="9038" status="PASS">
+        <test-method is-config="true" signature="LaunchChrome()[pri:0, instance:project_01_AutomationExerciseSite.LoginPage@3a52dba3]" started-at="2026-01-19T12:43:13 IST" name="LaunchChrome" finished-at="2026-01-19T12:43:20 IST" duration-ms="7309" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- LaunchChrome -->
-        <test-method signature="Login_TS_Login_010()[pri:0, instance:project_01_AutomationExerciseSite.LoginPage@3a52dba3]" started-at="2026-01-17T23:38:17 IST" name="Login_TS_Login_010" finished-at="2026-01-17T23:38:25 IST" duration-ms="7693" status="PASS">
+        <test-method signature="Login_TS_Login_010()[pri:0, instance:project_01_AutomationExerciseSite.LoginPage@3a52dba3]" started-at="2026-01-19T12:43:20 IST" name="Login_TS_Login_010" finished-at="2026-01-19T12:43:27 IST" duration-ms="6956" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- Login_TS_Login_010 -->
-        <test-method is-config="true" signature="quitBrowser()[pri:0, instance:project_01_AutomationExerciseSite.LoginPage@3a52dba3]" started-at="2026-01-17T23:38:25 IST" name="quitBrowser" finished-at="2026-01-17T23:38:27 IST" duration-ms="2559" status="PASS">
+        <test-method is-config="true" signature="quitBrowser()[pri:0, instance:project_01_AutomationExerciseSite.LoginPage@3a52dba3]" started-at="2026-01-19T12:43:27 IST" name="quitBrowser" finished-at="2026-01-19T12:43:29 IST" duration-ms="2502" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- quitBrowser -->
